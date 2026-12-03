@@ -1,26 +1,26 @@
-# Prompt 01: <short title>
+# Prompt 01: prompt_structure
 
 **Task:** what I wanted the AI to do
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+Explain Photosynthesis
 ```
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+ROLE: you are a Biology teacher .
+TASK: Explain photosynthesis .
+CONTEXT: 
+INSTRUCTIONS / CONSTRAINTS: Explain in 5 bullet points , under 100 words , with one real-life example
+FORMAT / AUDIENCE / TONE: class 8 students
 ```
 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
+| ChatGPT | before | 5 | 4 | 3 | 5 |
+| ChatGPT | after | 5 | 5 | 4 | 5 |
 | Gemini | before |  |  |  |  |
 | Gemini | after |  |  |  |  |
 | Claude | before |  |  |  |  |
