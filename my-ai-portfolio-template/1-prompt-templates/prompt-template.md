@@ -21,12 +21,12 @@ FORMAT / AUDIENCE / TONE: class 8 students
 |------|---------|-----------|--------|------|----------|
 | ChatGPT | before | 5 | 4 | 3 | 5 |
 | ChatGPT | after | 5 | 5 | 4 | 5 |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Gemini | before | 5 | 4 | 5 | 3 |
+| Gemini | after | 5 | 5 | 4 | 5 |
+| Claude | before | 3 | 4 | 5 | 3 |
+| Claude | after | 5 | 5 | 5 | 4 |
+| Copilot | before | 5 | 4 | 3 | 4 |
+| Copilot | after | 5 | 5 | 5 | 4 |
 
 ## Failure observed
 
