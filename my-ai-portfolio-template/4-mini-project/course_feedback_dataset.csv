@@ -1,0 +1,41 @@
+﻿feedback_id,course_name,rating_out_of_5,student_comment
+FB001,Introduction to Programming,5,The faculty explains difficult concepts with simple examples. The weekly coding exercises helped me understand loops and functions.
+FB002,Introduction to Programming,4,The practical sessions are useful and the instructor is approachable when we have doubts.
+FB003,Introduction to Programming,3,"The pace is sometimes too fast, especially when pointers are introduced."
+FB004,Introduction to Programming,2,"There are not enough lab computers, so some students have to share and get less practice time."
+FB005,Introduction to Programming,4,The real-world coding examples make the classes interesting.
+FB006,Introduction to Programming,2,Assignments are announced close to the deadline and the instructions are not always clear.
+FB007,Introduction to Programming,5,The faculty gives helpful feedback on our code and encourages us to ask questions.
+FB008,Introduction to Programming,3,More revision of previous topics before starting a new unit would be helpful.
+FB009,Introduction to Programming,4,The course materials and slides are well organised.
+FB010,Introduction to Programming,2,The projector and internet connection in the lab often do not work properly.
+FB011,Database Management Systems,5,SQL demonstrations are clear and the examples are relevant to real applications.
+FB012,Database Management Systems,4,The faculty is knowledgeable and explains normalization step by step.
+FB013,Database Management Systems,3,I need more practice writing complex SQL queries.
+FB014,Database Management Systems,2,The syllabus feels rushed near the end of the semester.
+FB015,Database Management Systems,4,The mini project helped us understand how databases are used in real systems.
+FB016,Database Management Systems,2,The evaluation criteria for the project were not shared clearly in advance.
+FB017,Database Management Systems,5,Doubt-clearing sessions before tests are very useful.
+FB018,Database Management Systems,3,Some lecture slides contain too much text and are difficult to revise from.
+FB019,Database Management Systems,4,The faculty connects theory with practical database examples.
+FB020,Database Management Systems,2,Lab hours are insufficient to complete the exercises without rushing.
+FB021,Computer Networks,5,The network diagrams and packet-flow explanations make complex topics easier.
+FB022,Computer Networks,4,The instructor encourages discussion and answers questions patiently.
+FB023,Computer Networks,3,More hands-on activities using network simulation tools would improve learning.
+FB024,Computer Networks,2,"Some classes start late, reducing the time available for the lesson."
+FB025,Computer Networks,4,The quizzes help us identify which topics we need to revise.
+FB026,Computer Networks,2,The course notes are sometimes uploaded after the lecture instead of before it.
+FB027,Computer Networks,5,The practical demonstrations of routing and switching were very helpful.
+FB028,Computer Networks,3,Please provide more solved numerical problems before the examination.
+FB029,Computer Networks,4,The faculty explains the subject clearly and maintains a good classroom environment.
+FB030,Computer Networks,2,The lab equipment is outdated and some experiments cannot be completed reliably.
+FB031,Engineering Mathematics,5,The faculty solves problems step by step and explains the reasoning behind each method.
+FB032,Engineering Mathematics,4,The extra problem-solving session before the test improved my confidence.
+FB033,Engineering Mathematics,3,I find it difficult to follow when several formulas are introduced in one class.
+FB034,Engineering Mathematics,2,We need more time to practise problems during class instead of only copying solutions.
+FB035,Engineering Mathematics,4,The examples from previous examination papers are useful.
+FB036,Engineering Mathematics,2,Doubts raised by students are sometimes left unanswered because the class runs out of time.
+FB037,Engineering Mathematics,5,The faculty is supportive and gives alternative methods for solving problems.
+FB038,Engineering Mathematics,3,A short recap at the beginning of each class would help us remember earlier concepts.
+FB039,Engineering Mathematics,4,The assignments are relevant to the topics taught in class.
+FB040,Engineering Mathematics,2,"The timetable has too many consecutive mathematics periods, which makes it hard to concentrate."
